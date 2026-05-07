@@ -60,44 +60,45 @@
 \setcounter{reviewer@counter}{0}
 \newcounter{reviewcomment@counter}[reviewer@counter]
 \setcounter{reviewcomment@counter}{0}
+\newcounter{tocsec}
+\setcounter{tocsec}{0}
 %%%
 
 %%% Commands
 \renewcommand*{\maketitle}{%
-	\begin{titlepage}
-		\begin{center}
-			\vspace*{1cm}
-			\large{Responses to Reviewers' Comments for Manuscript \reviewresponse@manuscript}\\
+	\begin{center}
+		\vspace*{0.5cm}
+		\Large{\textbf{Response Letter for Manuscript \reviewresponse@manuscript}}\\
 
-			\vspace{1cm}
-			\textbf{\LARGE{\@title}}\\
-			\vspace{1cm}
-			\large{Addressed Comments for Publication to}
-			
-			\Large{\reviewresponse@journal}
-			
-			\large{by}
-			
-			{\large{\@author}}
-		\end{center}
-	\end{titlepage}
+		\vspace{1cm}
+		\textbf{\LARGE{\@title}}\\
+		\vspace{1cm}
+		\large{Addressed Comments for Publication to}
+		
+		\Large{\reviewresponse@journal}
+	\end{center}
+	\vspace{0.5cm}
 }
 
 \newcommand{\editor}{
 	\clearpage
+	\refstepcounter{tocsec}
 	\@ifundefined{pdfbookmark}{}{%
 		\pdfbookmark[1]{Reponse to the Meta Review}{hyperref@editor}%
 	}%
 	\section*{\textbf{Response to the Meta Review}}
+    \addcontentsline{toc}{section}{\protect\numberline{\Roman{tocsec}}Response to the Meta Review}
 }
 
 \newcommand{\reviewer}{
 	\clearpage
 	\refstepcounter{reviewer@counter}%
+	\refstepcounter{tocsec}%
 	\@ifundefined{pdfbookmark}{}{%
 		\pdfbookmark[1]{Reviewer \arabic{reviewer@counter}}{hyperref@reviewer\arabic{reviewer@counter}}%
 	}%
 	\section*{\textbf{\bfseries{Response to Reviewer \arabic{reviewer@counter}}}}
+    \addcontentsline{toc}{section}{\protect\numberline{\Roman{tocsec}}Response to Reviewer \arabic{reviewer@counter}}
 }
 %%%
 

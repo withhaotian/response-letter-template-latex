@@ -1,13 +1,18 @@
 \documentclass[12pt,american]{article}
 \usepackage[T1]{fontenc}
-\usepackage{fourier}
+\usepackage{times}
 \usepackage[hidelinks]{hyperref}
+\usepackage{tocloft}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsecaftersnum}{.}
+\setlength{\cftsecindent}{1em}
+\setlength{\cftsecnumwidth}{2em}
 \usepackage{babel}
 \usepackage[babel]{microtype}
 \usepackage[babel]{csquotes}
-\usepackage[journal={IEEE Transactions on Visualization and Computer Graphics},
-			manuscript={TVCG-2025-X},
-			editor={Dr. Doom}]{reviewresponse}
+\usepackage[journal={IEEE Transactions on Mobile Computing},
+			manuscript={TMC-2026-X},
+			editor={Editor}]{reviewresponse}
 \usepackage{fancyhdr}
 \usepackage{lastpage}
 \usepackage[a4paper,total={160mm,245mm},left=25mm,top=25mm]{geometry}
@@ -21,8 +26,8 @@
 \bibliography{literature.bib}
 
 
-\title{My Awesome Paper Title}
-\author{Donald Duck and Mickey Mouse}
+\title{Paper Title}
+\author{Authors}
 
 
 \begin{document}
@@ -30,7 +35,16 @@
 
 % Cover Letter
 \input{cover_letter.tex}
-\setcounter{page}{0}
+
+\newpage
+% Summary of Changes
+\input{summary_change.tex}
+
+\newpage
+\tableofcontents
+\newpage
+
+\setcounter{page}{1}
 \pagestyle{fancy}
 \fancyfoot[R]{\thepage\ / \pageref{LastPage}}
 \fancyfoot[L]{Response Letter for \manuscript}
