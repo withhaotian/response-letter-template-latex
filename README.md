@@ -1,6 +1,6 @@
 # LaTeX Template for Review Responses
 
-This repository is adapted from [Karl-Ludwig Besser's template](https://www.overleaf.com/latex/templates/review-response-template/tmbvmjstxwrd) and [Journal-Response-Letter-Template-LaTeX](https://github.com/shellywhen/Journal-Response-Letter-Template-LaTeX.git). You may preview the PDF file [here](https://github.com/withhaotian/response-letter-template-latex/blob/main/Response_Letter_Template.pdf)
+This repository is adapted from [Karl-Ludwig Besser's template](https://www.overleaf.com/latex/templates/review-response-template/tmbvmjstxwrd) and [Journal-Response-Letter-Template-LaTeX](https://github.com/shellywhen/Journal-Response-Letter-Template-LaTeX.git). You may preview the PDF file [here](https://github.com/withhaotian/response-letter-template-latex/blob/main/review_response.pdf)
 
 # Usage
 

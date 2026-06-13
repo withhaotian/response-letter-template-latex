@@ -65,6 +65,16 @@
 %%%
 
 %%% Commands
+\newcommand{\reviewerdecision}[1]{%
+    \vspace{0.2em}
+    \noindent
+    \setlength{\fboxsep}{3pt}%
+    \sbox0{\colorbox{colorcommentframe}{\textcolor{white}{\hspace{10pt}\bfseries\strut Recommendation\hspace{10pt}}}}%
+    \copy0%
+    \colorbox{colorcommentbg}{\makebox[\dimexpr\linewidth-\wd0-2\fboxsep][l]{\hspace{6pt}\strut\textit{#1}}}%
+    \vspace{0.1em}
+}
+
 \renewcommand*{\maketitle}{%
 	\begin{center}
 		\vspace*{0.5cm}
